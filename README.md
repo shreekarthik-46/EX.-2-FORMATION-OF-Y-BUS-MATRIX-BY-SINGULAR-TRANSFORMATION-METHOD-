@@ -62,4 +62,7 @@ a'
 a'*y*a
 ```
 # OUTPUT:
+<img width="1157" height="737" alt="image" src="https://github.com/user-attachments/assets/f9458af9-a09e-4a1c-81c4-9095076c4800" />
+
 # RESULT:
+Thus, the MATLAB program for the formation of the bus admittance matrix (Y-bus) using the singular transformation method was successfully developed and executed, and the resultant Y-bus matrix was obtained using the relation
